@@ -1,0 +1,12 @@
+@"
+.venv/
+*.dist/
+*.build/
+*.onefile-build/
+build/
+dist/
+*.spec
+*.exe
+nuitka-crash-report.xml
+__pycache__/
+"@ | Out-File -Encoding utf8 .gitignore
